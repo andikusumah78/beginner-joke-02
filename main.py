@@ -1,4 +1,4 @@
-"""Beginner one-liner joke: writes /output/entry.txt (stdlib only)."""
+"""Beginner one-liner joke entry: writes /output/entry.txt (stdlib only)."""
 
 import os
 
